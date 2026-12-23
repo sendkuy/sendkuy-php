@@ -92,7 +92,7 @@ $sendkuy->messages()->send($params, ['idempotency_key' => 'order-1042-shipped'])
 
 | Option | Default | |
 | --- | --- | --- |
-| `base_url` | `https://app.sendkuy.com/api/v1` | change it only to reach a proxy or a mock server in tests |
+| `base_url` | `https://api.sendkuy.com/v1` | change it only to reach a proxy or a mock server in tests |
 | `timeout` | `30` | seconds; also per request: `['timeout' => 10]` |
 | `max_retries` | `2` | |
 | `http_client` | Guzzle | any PSR-18 client |

@@ -81,7 +81,7 @@ final class ContractTest extends TestCase
 
         $request = $client->requests[0];
         $this->assertSame($verb, $request->getMethod());
-        $this->assertSame('/api/v1'.str_replace('{id}', 'obj_123', $path), $request->getUri()->getPath());
+        $this->assertSame('/v1'.str_replace('{id}', 'obj_123', $path), $request->getUri()->getPath());
 
         if ($hasBody) {
             $this->assertSame(self::PROBE, $client->body());
@@ -133,7 +133,7 @@ final class ContractTest extends TestCase
 
         (new SendKuy('sk_test_123', ['http_client' => $client]))->messages()->get("msg_1/../account\n");
 
-        $this->assertSame('/api/v1/messages/msg_1%2F..%2Faccount%0A', $client->requests[0]->getUri()->getPath());
+        $this->assertSame('/v1/messages/msg_1%2F..%2Faccount%0A', $client->requests[0]->getUri()->getPath());
     }
 
     public function test_empty_and_dot_ids_are_refused_before_any_request(): void

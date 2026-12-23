@@ -16,6 +16,6 @@ final class FakeNetworkException extends RuntimeException implements NetworkExce
 
     public function getRequest(): RequestInterface
     {
-        return new Request('GET', 'https://app.sendkuy.com/api/v1');
+        return new Request('GET', 'https://api.sendkuy.com/v1');
     }
 }

@@ -22,9 +22,9 @@ use stdClass;
 
 final class SendKuy
 {
-    public const VERSION = '1.2.0';
+    public const VERSION = '1.3.0';
 
-    public const DEFAULT_BASE_URL = 'https://app.sendkuy.com/api/v1';
+    public const DEFAULT_BASE_URL = 'https://api.sendkuy.com/v1';
 
     private readonly Transport $transport;
 
